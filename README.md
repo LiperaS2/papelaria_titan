@@ -236,10 +236,37 @@ O documento do projeto apresenta capturas de tela das seguintes áreas:
 
 ## Screenshots do sistema
 
-LOGIN
+LOGIN:
 
 <img width="675" height="606" alt="image" src="https://github.com/user-attachments/assets/b90fb560-0511-4300-a893-c39d078bee6a" />
 
+CADASTRO:
+
+<img width="560" height="565" alt="image" src="https://github.com/user-attachments/assets/42970228-6868-4b73-a473-c5e9276f11a4" />
+
+MENU:
+
+<img width="945" height="502" alt="image" src="https://github.com/user-attachments/assets/c706a06c-3c4a-486d-9aa4-d0461360ef60" />
+
+PRODUTOS:
+
+<img width="945" height="421" alt="image" src="https://github.com/user-attachments/assets/91fa8cb0-a8fe-4ec6-a4cf-52dd64d08143" />
+
+CATEGORIAS:
+
+<img width="945" height="470" alt="image" src="https://github.com/user-attachments/assets/35e8dc90-4ee0-4c4b-9770-5f321d1ca535" />
+
+CLIENTES:
+
+<img width="945" height="441" alt="image" src="https://github.com/user-attachments/assets/f7594a85-c7b4-4b73-9f2a-1b0448110fbb" />
+
+FORNECEDORES:
+
+<img width="945" height="388" alt="image" src="https://github.com/user-attachments/assets/4a96eb8d-fd08-4744-a7d7-560fda46b32a" />
+
+ESTOQUE:
+
+<img width="945" height="457" alt="image" src="https://github.com/user-attachments/assets/08d637a3-77a6-4602-9675-df451520d2c7" />
 
 ------------------------------------------------------------------------
 
