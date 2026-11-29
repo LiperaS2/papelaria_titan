@@ -236,7 +236,9 @@ O documento do projeto apresenta capturas de tela das seguintes áreas:
 
 ## Screenshots do sistema
 
-https://private-user-images.githubusercontent.com/198592662/722821209-b90fb560-0511-4300-a893-c39d078bee6a.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTU5ODU0MzQsIm5iZiI6MTc5NTk4NTEzNCwicGF0aCI6Ii8xOTg1OTI2NjIvNzIyODIxMjA5LWI5MGZiNTYwLTA1MTEtNDMwMC1hODkzLWMzOWQwNzhiZWU2YS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMTI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTEyOVQyMDQ1MzRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03MWExZGM3YjljZGU1NDk1ZjNlNDFhMjUyYTA5OGIwZTZlZDM5NTZkY2I5ZjE4NTU0MjZiM2E2M2ZiZmY0MWNlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.E6aRU5yNiRJ4Eg3a9hWtPN4zUh2O07FTT3LpsHR3bs0
+LOGIN
+<img width="675" height="606" alt="image" src="https://github.com/user-attachments/assets/b90fb560-0511-4300-a893-c39d078bee6a" />
+
 
 ------------------------------------------------------------------------
 
