@@ -1,3 +1,10 @@
+## Integrantes
+
+-   Felipe Rodrigues Lima --- 924204241
+-   Jean Carlo Alves Silva --- 924202043
+-   Kauã Sérgio Moscaliuc Moraes --- 924202568
+-   Vinicios Adelino Alves --- 924202198
+
 # Papelaria Titan
 
 Sistema desktop para gerenciamento das operações de uma papelaria,
@@ -227,12 +234,7 @@ O documento do projeto apresenta capturas de tela das seguintes áreas:
 -   Registro de compras.
 -   Gerenciamento de usuários.
 
-## Integrantes
 
--   Felipe Rodrigues Lima --- 924204241
--   Jean Carlo Alves Silva --- 924202043
--   Kauã Sérgio Moscaliuc Moraes --- 924202568
--   Vinicios Adelino Alves --- 924202198
 
 ------------------------------------------------------------------------
 
