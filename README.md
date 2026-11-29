@@ -246,27 +246,48 @@ CADASTRO:
 
 MENU:
 
+<img width="945" height="622" alt="image" src="https://github.com/user-attachments/assets/9bf1f961-fc01-4f42-948d-d7d7cc0e870d" />
+
+PRODUTOS
+
 <img width="945" height="502" alt="image" src="https://github.com/user-attachments/assets/c706a06c-3c4a-486d-9aa4-d0461360ef60" />
-
-PRODUTOS:
-
-<img width="945" height="421" alt="image" src="https://github.com/user-attachments/assets/91fa8cb0-a8fe-4ec6-a4cf-52dd64d08143" />
 
 CATEGORIAS:
 
-<img width="945" height="470" alt="image" src="https://github.com/user-attachments/assets/35e8dc90-4ee0-4c4b-9770-5f321d1ca535" />
+<img width="945" height="421" alt="image" src="https://github.com/user-attachments/assets/91fa8cb0-a8fe-4ec6-a4cf-52dd64d08143" />
 
 CLIENTES:
 
-<img width="945" height="441" alt="image" src="https://github.com/user-attachments/assets/f7594a85-c7b4-4b73-9f2a-1b0448110fbb" />
+<img width="945" height="470" alt="image" src="https://github.com/user-attachments/assets/35e8dc90-4ee0-4c4b-9770-5f321d1ca535" />
 
 FORNECEDORES:
 
-<img width="945" height="388" alt="image" src="https://github.com/user-attachments/assets/4a96eb8d-fd08-4744-a7d7-560fda46b32a" />
+<img width="945" height="441" alt="image" src="https://github.com/user-attachments/assets/f7594a85-c7b4-4b73-9f2a-1b0448110fbb" />
 
 ESTOQUE:
 
+<img width="945" height="388" alt="image" src="https://github.com/user-attachments/assets/4a96eb8d-fd08-4744-a7d7-560fda46b32a" />
+
+MOCIMENTAÇÃO ESTOQUE:
+
 <img width="945" height="457" alt="image" src="https://github.com/user-attachments/assets/08d637a3-77a6-4602-9675-df451520d2c7" />
+
+VENDA:
+
+<img width="945" height="437" alt="image" src="https://github.com/user-attachments/assets/e0c49878-0f12-4e4e-a3dc-1ac81c4ac771" />
+
+RELATORIO DE VENDAS:
+
+<img width="945" height="447" alt="image" src="https://github.com/user-attachments/assets/19463ac1-4b28-4c2b-9c80-2b5fc5f2408b" />
+
+REGISTRO DE COMPRA:
+
+<img width="945" height="416" alt="image" src="https://github.com/user-attachments/assets/834e87b3-237e-439e-ad41-a5158215d9fb" />
+
+GERENCIAMENTO DE USUARIO:
+
+<img width="945" height="427" alt="image" src="https://github.com/user-attachments/assets/8c57c170-51ae-4b4c-ae19-69a3d6832246" />
+
 
 ------------------------------------------------------------------------
 
