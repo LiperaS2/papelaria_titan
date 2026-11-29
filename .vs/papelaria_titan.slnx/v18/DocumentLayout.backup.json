@@ -1,0 +1,699 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|c:\\users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\dao\\usuariodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\dao\\usuariodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|c:\\users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmhistoricovendas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmhistoricovendas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\dao\\vendadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\dao\\vendadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\venda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\venda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmvendas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmvendas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\dao\\produtodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\dao\\produtodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmcompras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmcompras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\dao\\pedidocompradao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\dao\\pedidocompradao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\dao\\fornecedordao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\dao\\fornecedordao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\dao\\movimentacaoestoquedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\dao\\movimentacaoestoquedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\dao\\estoquedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\dao\\estoquedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\pedidocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\pedidocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\itempedidocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\itempedidocompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\promocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\promocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\itemvenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\itemvenda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\infra\\conexaomysql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\infra\\conexaomysql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\movimentacaoestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\movimentacaoestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmmovimentacoesestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmmovimentacoesestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmcadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmcadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\estoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\estoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmfornecedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmfornecedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\dao\\clientedao.cs||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\dao\\clientedao.cs||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmcategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmcategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\dao\\categoriadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\dao\\categoriadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmcadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmcadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\seguran\u00E7a\\segurancasenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\seguran\u00E7a\\segurancasenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\produtopromocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\produtopromocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\papelariatitan\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\papelariatitan\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07A62A8C-CB59-45B9-A230-389243C29F7D}|papelaria_titan\\papelaria_titan.csproj|solutionrelative:papelaria_titan\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmVendas.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmVendas.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmVendas.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmVendas.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmVendas.cs",
+              "ViewState": "AgIAAEMBAAAAAAAAAAAswGABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T15:54:24.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmEstoque.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmEstoque.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmEstoque.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmEstoque.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmEstoque.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAADwv8AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T15:22:59.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmClientes.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmClientes.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmClientes.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmClientes.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmClientes.cs",
+              "ViewState": "AgIAAF0BAAAAAAAAAAAswHkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:54:41.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmLogin.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmLogin.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAswKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:15:43.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmPrincipal.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmPrincipal.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAswL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:32:42.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioDAO.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\UsuarioDAO.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\DAO\\UsuarioDAO.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\UsuarioDAO.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\DAO\\UsuarioDAO.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAowAwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:57:22.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmProdutos.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmProdutos.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmProdutos.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmProdutos.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmProdutos.cs",
+              "ViewState": "AgIAAEUCAAAAAAAAAAAswGECAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:49:24.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VendaDAO.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\VendaDAO.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\DAO\\VendaDAO.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\VendaDAO.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\DAO\\VendaDAO.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAswMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T15:54:01.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmHistoricoVendas.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmHistoricoVendas.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmHistoricoVendas.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmHistoricoVendas.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmHistoricoVendas.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAswO0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T16:33:44.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Venda.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Venda.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\Venda.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Venda.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\Venda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:55:15.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EstoqueDAO.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\EstoqueDAO.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\DAO\\EstoqueDAO.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\EstoqueDAO.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\DAO\\EstoqueDAO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T15:19:02.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PedidoCompra.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\PedidoCompra.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\PedidoCompra.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\PedidoCompra.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\PedidoCompra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:55:54.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmUsuarios.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmUsuarios.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmUsuarios.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmUsuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T16:24:31.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PedidoCompraDAO.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\PedidoCompraDAO.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\DAO\\PedidoCompraDAO.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\PedidoCompraDAO.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\DAO\\PedidoCompraDAO.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAADwv5gAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T16:18:07.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmCompras.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmCompras.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmCompras.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmCompras.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmCompras.cs",
+              "ViewState": "AgIAAFMBAAAAAAAAAADwv28BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T16:18:50.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProdutoDAO.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\ProdutoDAO.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\DAO\\ProdutoDAO.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\ProdutoDAO.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\DAO\\ProdutoDAO.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAADwv9IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:48:30.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ItemPedidoCompra.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\ItemPedidoCompra.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\ItemPedidoCompra.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\ItemPedidoCompra.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\ItemPedidoCompra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:56:08.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MovimentacaoEstoqueDAO.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\MovimentacaoEstoqueDAO.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\DAO\\MovimentacaoEstoqueDAO.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\MovimentacaoEstoqueDAO.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\DAO\\MovimentacaoEstoqueDAO.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAwLMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T15:34:19.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FornecedorDAO.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\FornecedorDAO.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\DAO\\FornecedorDAO.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\FornecedorDAO.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\DAO\\FornecedorDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:58:47.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Promocao.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Promocao.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\Promocao.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Promocao.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\Promocao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:56:31.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Produto.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:53:56.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ConexaoMySQL.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Infra\\ConexaoMySQL.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Infra\\ConexaoMySQL.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Infra\\ConexaoMySQL.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Infra\\ConexaoMySQL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:43:26.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FrmPrincipal.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmPrincipal.cs [Design]",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmPrincipal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:50:36.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ItemVenda.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\ItemVenda.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\ItemVenda.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\ItemVenda.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\ItemVenda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:55:35.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FrmMovimentacoesEstoque.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmMovimentacoesEstoque.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmMovimentacoesEstoque.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmMovimentacoesEstoque.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmMovimentacoesEstoque.cs",
+              "ViewState": "AgIAAE0BAAAAAAAAAADwv2kBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T15:36:11.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MovimentacaoEstoque.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\MovimentacaoEstoque.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\MovimentacaoEstoque.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\MovimentacaoEstoque.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\MovimentacaoEstoque.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:55:00.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FrmCadastroUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmCadastroUsuario.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmCadastroUsuario.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmCadastroUsuario.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmCadastroUsuario.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:25:51.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FrmFornecedores.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmFornecedores.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmFornecedores.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmFornecedores.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmFornecedores.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAYwC0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T15:00:21.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Estoque.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Estoque.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\Estoque.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Estoque.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\Estoque.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:54:32.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Fornecedor.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Fornecedor.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\Fornecedor.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Fornecedor.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\Fornecedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:54:13.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ClienteDAO.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\ClienteDAO.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\DAO\\ClienteDAO.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\ClienteDAO.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\DAO\\ClienteDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:53:18.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CategoriaDAO.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\CategoriaDAO.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\DAO\\CategoriaDAO.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\DAO\\CategoriaDAO.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\DAO\\CategoriaDAO.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAmwIMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:36:48.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FrmCadastroUsuario.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmCadastroUsuario.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmCadastroUsuario.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmCadastroUsuario.cs [Design]",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmCadastroUsuario.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:37:19.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FrmCategorias.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmCategorias.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmCategorias.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmCategorias.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmCategorias.cs",
+              "ViewState": "AgIAABcBAAAAAAAAAAAmwC4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:35:32.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FrmLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Forms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Forms\\FrmLogin.cs [Design]",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Forms\\FrmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:24:26.089Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ProdutoPromocao.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\ProdutoPromocao.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\ProdutoPromocao.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\ProdutoPromocao.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\ProdutoPromocao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:56:47.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\Program.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\Program.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\Program.cs",
+              "RelativeToolTip": "papelaria_titan\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:44:08.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Usuario.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:50:24.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SegurancaSenha.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\seguran\u00E7a\\SegurancaSenha.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\seguran\u00E7a\\SegurancaSenha.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\seguran\u00E7a\\SegurancaSenha.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\seguran\u00E7a\\SegurancaSenha.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:13:32.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Categoria.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:52:55.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\PapelariaTitan\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\PapelariaTitan\\Models\\Cliente.cs",
+              "RelativeToolTip": "papelaria_titan\\PapelariaTitan\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:50:51.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\Form1.cs",
+              "RelativeDocumentMoniker": "papelaria_titan\\Form1.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\papelaria_titan\\papelaria_titan\\Form1.cs [Design]",
+              "RelativeToolTip": "papelaria_titan\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T22:39:07.003Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
