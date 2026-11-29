@@ -237,6 +237,7 @@ O documento do projeto apresenta capturas de tela das seguintes áreas:
 ## Screenshots do sistema
 
 LOGIN
+
 <img width="675" height="606" alt="image" src="https://github.com/user-attachments/assets/b90fb560-0511-4300-a893-c39d078bee6a" />
 
 
