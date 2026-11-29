@@ -5,6 +5,9 @@
 -   Kauã Sérgio Moscaliuc Moraes --- 924202568
 -   Vinicios Adelino Alves --- 924202198
 
+USUARIO: admin@papelariatitan.com
+SENHA: Titan@123
+
 # Papelaria Titan
 
 Sistema desktop para gerenciamento das operações de uma papelaria,
